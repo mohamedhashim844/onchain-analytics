@@ -2,7 +2,7 @@
 
 Live DeFi protocol economics dashboard, Python ETL pipelines, and Ethereum BigQuery SQL analyses.
 
-**Live Dashboard:** [DeFi Protocol Economics (Streamlit)](paparazzi-onchain.streamlit.app)  
+**Live Dashboard:** [DeFi Protocol Economics (Streamlit)](https://paparazzi-onchain.streamlit.app/)  
 **Author:** [@mohammed__hash_](https://x.com/mohammed__hash_)
 
 ---
