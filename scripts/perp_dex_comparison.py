@@ -67,6 +67,7 @@ def plot_efficiency_chart(df: pd.DataFrame, output_path: Path) -> None:
     muted_color = "#9CA3AF"
     grid_color = "#1F2937"
 
+    plt.rcParams["text.parse_math"] = False
     fig, ax = plt.subplots(figsize=(11.5, 6.2), dpi=200)
     fig.patch.set_facecolor(bg_color)
     ax.set_facecolor(bg_color)
